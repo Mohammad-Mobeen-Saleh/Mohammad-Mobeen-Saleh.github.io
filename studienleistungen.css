@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap');
 /* STUDIENLEISTUNGEN */
 
 
@@ -421,4 +422,18 @@
     }
 
 
+}
+.results-intro h1 em { color: #718ff2; }
+.results-intro p { color: #d2d2ce; }
+.back-link, .back-link:hover { color: white; border-color: #aaa; }
+
+.results-page { width: 100%; }
+.results-hero, .semester-section {
+    width: min(1180px, calc(100% - 48px));
+    margin-inline: auto;
+}
+.semester-index { color: #111; }
+
+@media (max-width: 780px) {
+    .results-hero, .semester-section { width: min(1180px, calc(100% - 32px)); }
 }
