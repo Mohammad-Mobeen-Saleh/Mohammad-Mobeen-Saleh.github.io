@@ -12,15 +12,23 @@
         name="description"
         content="Persönliches Portfolio von Mohammad Mobeen Saleh mit Studium, Projekten, Kenntnissen und beruflichem Werdegang.">
 
+    <meta name="theme-color" content="#F1ECE2">
+
     <title>Portfolio | Mohammad Mobeen Saleh</title>
 
-    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=3">
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&amp;family=Instrument+Serif:ital@0;1&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
+
+    <link rel="stylesheet" href="style.css?v=r1">
+
+    <script>document.documentElement.classList.add("js");</script>
 </head>
 
 
-<body>
+<body class="page-home">
 
     <header class="site-header">
 
@@ -32,9 +40,11 @@
         <button
             class="menu-button"
             id="menuButton"
+            type="button"
             aria-expanded="false"
             aria-controls="mainNav">
-            Menü
+            <span class="menu-label">Menü</span>
+            <span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
         </button>
 
 
@@ -50,7 +60,11 @@
             <a href="#sprachen">Sprachen</a>
             <a href="#kontakt">Kontakt</a>
 
+            <span class="nav-indicator" aria-hidden="true"></span>
+
         </nav>
+
+        <span class="scroll-progress" aria-hidden="true"></span>
 
     </header>
 
@@ -61,19 +75,19 @@
 
         <!-- START -->
 
-        <div class="title-band">
+        <div class="title-band" data-tone="light">
         <section class="hero">
 
 
             <div class="hero-copy">
 
-                <h1>
-                    Mohammad<br>
-                    <em>Mobeen Saleh</em>
+                <h1 class="kinetic-title">
+                    <span class="line line-1">Mohammad</span><br>
+                    <em class="line line-2">Mobeen Saleh</em>
                 </h1>
 
 
-                <p class="hero-text">
+                <p class="hero-text" data-reveal>
 
                     Ich studiere Wirtschaftsinformatik an der Hochschule Luzern
                     und interessiere mich besonders für IT Security,
@@ -81,9 +95,10 @@
 
                 </p>
 
-                <div class="hero-actions">
-                    <a class="primary-link" href="#projekte">
-                        Projekte ansehen
+                <div class="hero-actions" data-reveal>
+                    <a class="primary-link magnetic" href="#projekte">
+                        <span class="link-label">Projekte ansehen</span>
+                        <svg class="link-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
                     </a>
                 </div>
 
@@ -93,15 +108,27 @@
 
             <!-- PORTRAIT -->
 
-            <div class="portrait-card">
+            <div class="portrait-card" data-reveal="portrait">
+
+                <span class="portrait-sun" aria-hidden="true"></span>
+
+                <svg class="portrait-ring" viewBox="0 0 200 200" aria-hidden="true">
+                    <circle cx="100" cy="100" r="96"/>
+                    <circle cx="100" cy="100" r="84"/>
+                </svg>
 
                 <div class="portrait-frame">
 
                     <img
                         src="profil.webp"
-                        alt="Porträt von Mohammad Mobeen Saleh">
+                        alt="Porträt von Mohammad Mobeen Saleh"
+                        width="613"
+                        height="790"
+                        fetchpriority="high">
 
                 </div>
+
+                <span class="portrait-block" aria-hidden="true"></span>
 
             </div>
 
@@ -117,54 +144,58 @@
             class="content-section about-section">
 
             <p class="section-number">
-                01 / Über mich
+                <span class="section-index">01</span> <span class="section-name">/ Über mich</span>
             </p>
 
 
-            <div>
+            <div class="section-body">
 
-                <h2>
+                <h2 class="scrub-title">
                     Zwischen Menschen, Business und Technologie.
                 </h2>
 
 
-                <p>
+                <div class="about-copy">
 
-                    Ich bin Mohammad Mobeen Saleh und studiere
-                    Wirtschaftsinformatik an der Hochschule Luzern.
-                    Vor meinem Studium absolvierte ich eine Berufslehre
-                    als Fachmann Kundendialog EFZ sowie die Berufsmaturität.
+                    <p data-reveal>
 
-                </p>
+                        Ich bin Mohammad Mobeen Saleh und studiere
+                        Wirtschaftsinformatik an der Hochschule Luzern.
+                        Vor meinem Studium absolvierte ich eine Berufslehre
+                        als Fachmann Kundendialog EFZ sowie die Berufsmaturität.
 
-
-                <p>
-
-                    Durch meine mehrjährige Tätigkeit bei Betty Bossi
-                    verbinde ich praktische Erfahrung im direkten
-                    Kundenkontakt mit Themen aus Informatik, Wirtschaft
-                    und Digitalisierung.
-
-                </p>
+                    </p>
 
 
-                <p>
+                    <p data-reveal>
 
-                    Besonders spannend finde ich Aufgaben, bei denen
-                    ein Problem zuerst verstanden und strukturiert wird,
-                    bevor daraus eine passende Lösung entwickelt wird.
+                        Durch meine mehrjährige Tätigkeit bei Betty Bossi
+                        verbinde ich praktische Erfahrung im direkten
+                        Kundenkontakt mit Themen aus Informatik, Wirtschaft
+                        und Digitalisierung.
 
-                </p>
+                    </p>
 
 
-                <p>
+                    <p data-reveal>
 
-                    Diese Webseite ist mein persönliches Portfolio.
-                    Hier sammle ich meinen Werdegang, aktuelle Studienthemen,
-                    Projekte, Kenntnisse, Studienleistungen und zusätzliche
-                    Qualifikationen.
+                        Besonders spannend finde ich Aufgaben, bei denen
+                        ein Problem zuerst verstanden und strukturiert wird,
+                        bevor daraus eine passende Lösung entwickelt wird.
 
-                </p>
+                    </p>
+
+
+                    <p data-reveal>
+
+                        Diese Webseite ist mein persönliches Portfolio.
+                        Hier sammle ich meinen Werdegang, aktuelle Studienthemen,
+                        Projekte, Kenntnisse, Studienleistungen und zusätzliche
+                        Qualifikationen.
+
+                    </p>
+
+                </div>
 
             </div>
 
@@ -179,20 +210,20 @@
             class="content-section career-section">
 
             <p class="section-number">
-                02 / Werdegang
+                <span class="section-index">02</span> <span class="section-name">/ Werdegang</span>
             </p>
 
 
-            <div class="career-content">
+            <div class="career-content section-body">
 
-                <h2>
+                <h2 class="split-title">
                     Mein Weg bisher.
                 </h2>
 
 
                 <!-- BERUFSERFAHRUNG -->
 
-                <div class="career-block">
+                <div class="career-block timeline">
 
                     <p class="subsection-label">
                         Berufserfahrung
@@ -200,7 +231,7 @@
 
 
 
-                    <article class="career-entry">
+                    <article class="career-entry" data-reveal>
 
                         <div class="career-meta">
 
@@ -211,7 +242,7 @@
                         </div>
 
 
-                        <div>
+                        <div class="career-body">
 
                             <h3>
                                 Kundenberater <span class="status">Aktuell</span></h3>
@@ -255,7 +286,7 @@
 
 
 
-                    <article class="career-entry">
+                    <article class="career-entry" data-reveal>
 
                         <div class="career-meta">
 
@@ -266,7 +297,7 @@
                         </div>
 
 
-                        <div>
+                        <div class="career-body">
 
                             <h3>
                                 Fachmann Kundendialog EFZ
@@ -314,7 +345,7 @@
 
                 <!-- AUSBILDUNG -->
 
-                <div class="career-block education-block">
+                <div class="career-block education-block timeline">
 
                     <p class="subsection-label">
                         Ausbildung
@@ -322,14 +353,14 @@
 
 
 
-                    <article class="education-entry">
+                    <article class="education-entry" data-reveal>
 
                         <span class="education-year">
                             Seit 02/2026
                         </span>
 
 
-                        <div>
+                        <div class="career-body">
 
                             <h3>
                                 Bachelor of Science in Wirtschaftsinformatik <span class="status">Aktuell</span></h3>
@@ -341,7 +372,7 @@
                             <p>
                                 Major Business IT Management &amp; Security
                             </p>
-                            <a class="related" href="studienleistungen.html">Studienleistungen ansehen</a>
+                            <a class="related" href="studienleistungen.html"><span class="link-label">Studienleistungen ansehen</span><svg class="link-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
 
                         </div>
 
@@ -349,14 +380,14 @@
 
 
 
-                    <article class="education-entry">
+                    <article class="education-entry" data-reveal>
 
                         <span class="education-year">
                             08/2023 - 07/2025
                         </span>
 
 
-                        <div>
+                        <div class="career-body">
 
                             <h3>
                                 Berufsmaturität
@@ -376,14 +407,14 @@
 
 
 
-                    <article class="education-entry">
+                    <article class="education-entry" data-reveal>
 
                         <span class="education-year">
                             08/2020 - 07/2023
                         </span>
 
 
-                        <div>
+                        <div class="career-body">
 
                             <h3>
                                 Fachmann Kundendialog EFZ
@@ -416,18 +447,18 @@
             class="content-section current-section">
 
             <p class="section-number">
-                03 / Aktuell
+                <span class="section-index">03</span> <span class="section-name">/ Aktuell</span>
             </p>
 
 
-            <div>
+            <div class="section-body">
 
-                <h2>
+                <h2 class="split-title">
                     Womit ich mich aktuell beschäftige.
                 </h2>
 
 
-                <p class="section-intro">
+                <p class="section-intro" data-reveal>
 
                     Ein Einblick in die fachlichen Themen,
                     mit denen ich mich momentan im Studium
@@ -437,10 +468,10 @@
 
 
 
-                <div class="current-grid">
+                <div class="current-grid" data-stagger>
 
 
-                    <article class="current-card">
+                    <article class="current-card flood" data-reveal>
 
                         <h3>
                             Advanced Programming
@@ -457,7 +488,7 @@
 
 
 
-                    <article class="current-card">
+                    <article class="current-card flood" data-reveal>
 
                         <h3>
                             Web Communication Technologies
@@ -469,11 +500,11 @@
                             Qualität, Testing und Deployment.
                         </p>
 
-                    <a class="related" href="#projekt-notenrechner">Projekt dazu: Notenrechner</a></article>
+                    <a class="related" href="#projekt-notenrechner"><span class="link-label">Projekt dazu: Notenrechner</span><svg class="link-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a></article>
 
 
 
-                    <article class="current-card">
+                    <article class="current-card flood" data-reveal>
 
                         <h3>
                             Requirements Engineering
@@ -485,11 +516,11 @@
                             anhand praxisnaher Fallstudien anwenden.
                         </p>
 
-                    <a class="related" href="#projekt-fallstudien">Projekt dazu: Fallstudien</a></article>
+                    <a class="related" href="#projekt-fallstudien"><span class="link-label">Projekt dazu: Fallstudien</span><svg class="link-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a></article>
 
 
 
-                    <article class="current-card">
+                    <article class="current-card flood" data-reveal>
 
                         <h3>
                             Digitized Resource Planning &amp; Controlling
@@ -505,7 +536,7 @@
 
 
 
-                    <article class="current-card">
+                    <article class="current-card flood" data-reveal>
 
                         <h3>
                             Project and Teamwork
@@ -518,11 +549,11 @@
                             mögliche Lösungen entwickeln.
                         </p>
 
-                    <a class="related" href="#projekt-erp">Projekt dazu: ERP-Integration</a></article>
+                    <a class="related" href="#projekt-erp"><span class="link-label">Projekt dazu: ERP-Integration</span><svg class="link-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a></article>
 
 
 
-                    <article class="current-card">
+                    <article class="current-card flood" data-reveal>
 
                         <h3>
                             Mathematics with Python
@@ -547,24 +578,24 @@
 
         <!-- PROJEKTE -->
 
-        <div class="project-band">
+        <div class="project-band" data-tone="dark">
         <section
             id="projekte"
             class="content-section projects-section">
 
             <p class="section-number">
-                04 / Projekte
+                <span class="section-index">04</span> <span class="section-name">/ Projekte</span>
             </p>
 
 
-            <div>
+            <div class="section-body">
 
-                <h2>
+                <h2 class="split-title">
                     Lernen durch Anwenden.
                 </h2>
 
 
-                <p class="section-intro">
+                <p class="section-intro" data-reveal>
 
                     Eine Auswahl praktischer Arbeiten und Projekte
                     aus meinem Wirtschaftsinformatikstudium.
@@ -573,10 +604,10 @@
 
 
 
-                <div class="project-grid">
+                <div class="project-grid" data-stagger>
 
 
-                    <article class="project-card" id="projekt-notenrechner" tabindex="0">
+                    <article class="project-card tilt" id="projekt-notenrechner" tabindex="0" data-reveal>
                         <div class="project__visual">
                 <svg viewBox="0 0 440 260" fill="none" aria-hidden="true">
                   <rect class="ill-panel" x="40" y="22" width="360" height="216" rx="16"/>
@@ -591,15 +622,17 @@
                   <rect class="ill-line" x="62" y="158" width="116" height="8" rx="4"/>
                   <rect class="ill-input ill-input--focus" x="232" y="148" width="146" height="28" rx="8"/>
                   <rect class="ill-line-strong" x="246" y="158" width="28" height="8" rx="4"/>
-                  <rect class="ill-accent-soft" x="280" y="156" width="2" height="12" rx="1"/>
+                  <rect class="ill-accent-soft ill-caret" x="280" y="156" width="2" height="12" rx="1"/>
                   <line class="ill-dash" x1="62" y1="194" x2="378" y2="194"/>
                   <rect class="ill-line-strong" x="62" y="208" width="124" height="10" rx="5"/>
                   <g class="ill-pop">
                     <rect class="ill-accent" x="290" y="202" width="88" height="24" rx="12"/>
-                    <rect fill="#ffffff" x="312" y="210" width="44" height="8" rx="4"/>
+                    <rect class="ill-ink" x="312" y="210" width="44" height="8" rx="4"/>
                   </g>
                 </svg>
               </div>
+
+                        <div class="project-body">
 
                         <p class="project-type">
                             Web Communication Technologies
@@ -624,11 +657,13 @@
 
                         </div>
 
+                        </div>
+
                     </article>
 
 
 
-                    <article class="project-card" id="projekt-github-scrum" tabindex="0">
+                    <article class="project-card tilt" id="projekt-github-scrum" tabindex="0" data-reveal>
                         <div class="project__visual">
                 <svg viewBox="0 0 400 225" fill="none" aria-hidden="true">
                   <rect class="ill-panel" x="24" y="22" width="112" height="181" rx="12"/>
@@ -655,6 +690,8 @@
                 </svg>
               </div>
 
+                        <div class="project-body">
+
                         <p class="project-type">
                             IT Project Basics
                         </p>
@@ -678,16 +715,18 @@
 
                         </div>
 
+                        </div>
+
                     </article>
 
 
 
-                    <article class="project-card" id="projekt-fallstudien" tabindex="0">
+                    <article class="project-card tilt" id="projekt-fallstudien" tabindex="0" data-reveal>
                         <div class="project__visual">
                 <svg viewBox="0 0 400 225" fill="none" aria-hidden="true">
-                  <circle class="ill-dash" cx="200" cy="112" r="92"/>
+                  <circle class="ill-dash ill-orbit" cx="200" cy="112" r="92"/>
                   <circle class="ill-stroke" cx="200" cy="112" r="56"/>
-                  <path class="ill-stroke" d="M200 112L120 62M200 112L292 80M200 112L140 170M200 112L268 172M200 112L200 30M200 112L160 72M200 112L252 132"/>
+                  <path class="ill-stroke ill-spokes" d="M200 112L120 62M200 112L292 80M200 112L140 170M200 112L268 172M200 112L200 30M200 112L160 72M200 112L252 132"/>
                   <circle class="ill-node" cx="120" cy="62" r="10"/>
                   <circle class="ill-node" cx="292" cy="80" r="8"/>
                   <circle class="ill-node" cx="140" cy="170" r="8"/>
@@ -698,10 +737,12 @@
                   <circle class="ill-live" cx="268" cy="172" r="3.5"/>
                   <g class="ill-pop">
                     <circle class="ill-accent" cx="200" cy="112" r="20"/>
-                    <circle fill="#ffffff" cx="200" cy="112" r="5"/>
+                    <circle class="ill-ink" cx="200" cy="112" r="5"/>
                   </g>
                 </svg>
               </div>
+
+                        <div class="project-body">
 
                         <p class="project-type">
                             Requirements Engineering
@@ -726,11 +767,13 @@
 
                         </div>
 
+                        </div>
+
                     </article>
 
 
 
-                    <article class="project-card" id="projekt-erp" tabindex="0">
+                    <article class="project-card tilt" id="projekt-erp" tabindex="0" data-reveal>
                         <div class="project__visual">
                 <svg viewBox="0 0 400 225" fill="none" aria-hidden="true">
                   <line class="ill-dash" x1="20" y1="104" x2="380" y2="104"/>
@@ -749,6 +792,8 @@
                   <text class="ill-text" x="280" y="198" text-anchor="middle">LÖSUNG</text>
                 </svg>
               </div>
+
+                        <div class="project-body">
 
                         <p class="project-type">
                             Project and Teamwork
@@ -773,6 +818,8 @@
 
                         </div>
 
+                        </div>
+
                     </article>
 
 
@@ -792,18 +839,18 @@
             class="content-section skills-section">
 
             <p class="section-number">
-                05 / Kenntnisse
+                <span class="section-index">05</span> <span class="section-name">/ Kenntnisse</span>
             </p>
 
 
-            <div>
+            <div class="section-body">
 
-                <h2>
+                <h2 class="split-title">
                     Kenntnisse und Grundlagen.
                 </h2>
 
 
-                <p class="section-intro">
+                <p class="section-intro" data-reveal>
 
                     Technologien, Werkzeuge und Methoden,
                     mit denen ich im Studium, im Beruf
@@ -813,10 +860,10 @@
 
 
 
-                <div class="skills-grid">
+                <div class="skills-grid" data-stagger>
 
 
-                    <article class="skill-card">
+                    <article class="skill-card" data-reveal>
 
                         <h3>
                             Programmierung und Web
@@ -838,7 +885,7 @@
 
 
 
-                    <article class="skill-card">
+                    <article class="skill-card" data-reveal>
 
                         <h3>
                             Daten
@@ -858,7 +905,7 @@
 
 
 
-                    <article class="skill-card">
+                    <article class="skill-card" data-reveal>
 
                         <h3>
                             Quantitative Grundlagen
@@ -882,7 +929,7 @@
 
 
 
-                    <article class="skill-card">
+                    <article class="skill-card" data-reveal>
 
                         <h3>
                             Analyse und Projektarbeit
@@ -903,7 +950,7 @@
 
 
 
-                    <article class="skill-card">
+                    <article class="skill-card" data-reveal>
 
                         <h3>
                             IT Grundlagen
@@ -924,7 +971,7 @@
 
 
 
-                    <article class="skill-card">
+                    <article class="skill-card" data-reveal>
 
                         <h3>
                             Digitale Anwendungen und KI
@@ -960,18 +1007,18 @@
             class="content-section study-section">
 
             <p class="section-number">
-                06 / Studienthemen
+                <span class="section-index">06</span> <span class="section-name">/ Studienthemen</span>
             </p>
 
 
-            <div>
+            <div class="section-body">
 
-                <h2>
+                <h2 class="split-title">
                     Was mein Studium abdeckt.
                 </h2>
 
 
-                <p class="section-intro">
+                <p class="section-intro" data-reveal>
 
                     Eine Auswahl der Themenfelder, mit denen ich mich
                     während meines Wirtschaftsinformatikstudiums
@@ -980,10 +1027,10 @@
                 </p>
 
 
-                <div class="topic-list">
+                <div class="topic-list" data-stagger>
 
 
-                    <article class="topic-row">
+                    <article class="topic-row" data-reveal>
 
                         <div>
 
@@ -1004,7 +1051,7 @@
 
 
 
-                    <article class="topic-row">
+                    <article class="topic-row" data-reveal>
 
                         <div>
 
@@ -1026,7 +1073,7 @@
 
 
 
-                    <article class="topic-row">
+                    <article class="topic-row" data-reveal>
 
                         <div>
 
@@ -1048,7 +1095,7 @@
 
 
 
-                    <article class="topic-row">
+                    <article class="topic-row" data-reveal>
 
                         <div>
 
@@ -1070,7 +1117,7 @@
 
 
 
-                    <article class="topic-row">
+                    <article class="topic-row" data-reveal>
 
                         <div>
 
@@ -1092,7 +1139,7 @@
 
 
 
-                    <article class="topic-row">
+                    <article class="topic-row" data-reveal>
 
                         <div>
 
@@ -1113,7 +1160,7 @@
 
 
 
-                    <article class="topic-row">
+                    <article class="topic-row" data-reveal>
 
                         <div>
 
@@ -1135,7 +1182,7 @@
 
 
 
-                    <article class="topic-row">
+                    <article class="topic-row" data-reveal>
 
                         <div>
 
@@ -1172,21 +1219,27 @@
             class="content-section certificates-section">
 
             <p class="section-number">
-                07 / Qualifikationen
+                <span class="section-index">07</span> <span class="section-name">/ Qualifikationen</span>
             </p>
 
 
-            <div>
+            <div class="section-body">
 
-                <h2>
+                <h2 class="split-title">
                     Zertifikate und Zusatzqualifikationen.
                 </h2>
 
 
-                <div class="certificate-grid">
+                <div class="certificate-grid" data-stagger>
 
 
-                    <article class="certificate-card">
+                    <article class="certificate-card tilt" data-reveal>
+
+                        <svg class="seal" viewBox="0 0 120 120" aria-hidden="true">
+                            <circle class="seal-outer" cx="60" cy="60" r="56"/>
+                            <circle class="seal-inner" cx="60" cy="60" r="40"/>
+                            <path class="seal-star" d="M60 30l6 22 22 8-22 8-6 22-6-22-22-8 22-8z"/>
+                        </svg>
 
                         <p class="certificate-type">
                             Digitale Kompetenzen
@@ -1206,7 +1259,13 @@
 
 
 
-                    <article class="certificate-card">
+                    <article class="certificate-card tilt" data-reveal>
+
+                        <svg class="seal" viewBox="0 0 120 120" aria-hidden="true">
+                            <circle class="seal-outer" cx="60" cy="60" r="56"/>
+                            <circle class="seal-inner" cx="60" cy="60" r="40"/>
+                            <path class="seal-star" d="M60 30l6 22 22 8-22 8-6 22-6-22-22-8 22-8z"/>
+                        </svg>
 
                         <p class="certificate-type">
                             Künstliche Intelligenz
@@ -1237,24 +1296,24 @@
 
         <section
             id="sprachen"
-            class="content-section study-section">
+            class="content-section languages-section">
 
             <p class="section-number">
-                08 / Sprachen
+                <span class="section-index">08</span> <span class="section-name">/ Sprachen</span>
             </p>
 
 
-            <div>
+            <div class="section-body">
 
-                <h2>
+                <h2 class="split-title">
                     Sprachkenntnisse.
                 </h2>
 
 
-                <div class="topic-list">
+                <div class="language-list" data-stagger>
 
 
-                    <article class="topic-row">
+                    <article class="language-row" data-reveal>
 
                         <div>
 
@@ -1272,7 +1331,7 @@
 
 
 
-                    <article class="topic-row">
+                    <article class="language-row" data-reveal>
 
                         <div>
 
@@ -1290,7 +1349,7 @@
 
 
 
-                    <article class="topic-row">
+                    <article class="language-row" data-reveal>
 
                         <div>
 
@@ -1308,7 +1367,7 @@
 
 
 
-                    <article class="topic-row">
+                    <article class="language-row" data-reveal>
 
                         <div>
 
@@ -1326,7 +1385,7 @@
 
 
 
-                    <article class="topic-row">
+                    <article class="language-row" data-reveal>
 
                         <div>
 
@@ -1355,22 +1414,27 @@
 
     </main>
 
-    <div class="contact-band">
+    <div class="contact-band" data-tone="signal">
         <section
             id="kontakt"
             class="contact-section">
 
+            <svg class="contact-burst" viewBox="0 0 200 200" aria-hidden="true">
+                <path d="M100 0v200M0 100h200M29.3 29.3l141.4 141.4M170.7 29.3L29.3 170.7"/>
+                <circle cx="100" cy="100" r="34"/>
+            </svg>
+
             <p class="section-number">
-                09 / Kontakt
+                <span class="section-index">09</span> <span class="section-name">/ Kontakt</span>
             </p>
 
 
-            <h2>
+            <h2 class="split-title contact-title">
                 Interesse an einem Austausch?
             </h2>
 
 
-            <p>
+            <p class="contact-text" data-reveal>
                 Ob für eine berufliche Möglichkeit,
                 ein Projekt oder einen fachlichen Austausch,
                 ich freue mich über eine Nachricht.
@@ -1378,12 +1442,14 @@
 
 
             <a
-                class="primary-link"
+                class="primary-link magnetic"
                 href="https://www.linkedin.com/in/mohammad-mobeen-saleh-87a8302a0/"
                 target="_blank"
-                rel="noopener noreferrer">
+                rel="noopener noreferrer"
+                data-reveal>
 
-                Kontakt über LinkedIn
+                <span class="link-label">Kontakt über LinkedIn</span>
+                <svg class="link-arrow link-arrow--out" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
 
             </a>
 
@@ -1396,7 +1462,8 @@
         </span>
 
         <a href="#start">
-            Nach oben
+            <span class="link-label">Nach oben</span>
+            <svg class="link-arrow link-arrow--up" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M6 12l6-6 6 6"/></svg>
         </a>
 
     </footer>
@@ -1404,7 +1471,7 @@
 
 
 
-    <script src="script.js"></script>
+    <script src="script.js?v=r1"></script>
 
     <script
         data-goatcounter="https://mmsaleh.goatcounter.com/count"
