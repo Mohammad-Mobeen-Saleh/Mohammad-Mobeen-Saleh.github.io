@@ -1555,6 +1555,13 @@ footer a:hover {
 .brand span, .main-nav a:hover { color: #91aaff; }
 .main-nav a { font-size: .86rem; letter-spacing: 0; }
 .hero { min-height: 0; padding-block: clamp(3rem, 6vw, 5.5rem); }
+<<<<<<< HEAD
+.hero { grid-template-rows: auto auto; row-gap: 0; }
+.hero-copy { grid-column: 1; grid-row: 1; }
+.portrait-card { grid-column: 2; grid-row: 1 / span 2; }
+.hero-actions { grid-column: 1; grid-row: 2; }
+=======
+>>>>>>> 553e1b4174161e7fd2ffb09263611a44e4de4557
 h1 { font-family: Arial, Helvetica, sans-serif; font-weight: 600; font-size: clamp(3rem, 6.9vw, 6.4rem); letter-spacing: -.074em; line-height: 1; }
 h1 em { color: #718ff2; font-family: Georgia, serif; letter-spacing: -.065em; }
 .hero-text { color: #d2d2ce; max-width: 48ch; }
