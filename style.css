@@ -1588,8 +1588,8 @@ h2 { font-family: Arial, Helvetica, sans-serif; font-weight: 600; letter-spacing
     .main-nav { background: #222; }
     .hero { gap: 2rem; }
     .portrait-card { width: min(100%, 390px); }
-    .portrait-frame { aspect-ratio: 1.35; box-shadow: 10px 10px 0 #080808; }
-    .portrait-frame img { object-position: center 32%; }
+    .portrait-frame { aspect-ratio: auto; box-shadow: 10px 10px 0 #080808; }
+    .portrait-frame img { display: block; width: 100%; height: auto; object-fit: contain; }
 }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior: auto; } }
 
@@ -1635,3 +1635,10 @@ h2 { font-family: Arial, Helvetica, sans-serif; font-weight: 600; letter-spacing
 .contact-band .primary-link:hover { border-bottom-color: #fff; }
 
 .contact-band footer { border-top-color: rgba(255, 255, 255, .16); }
+
+@media (max-width: 780px) {
+    html { overflow-x: hidden; overflow-x: clip; }
+    .content-section, .semester-section { overflow-wrap: anywhere; }
+    .project-grid, .current-grid, .skills-grid, .certificate-grid { grid-template-columns: minmax(0, 1fr); }
+    .title-band, .project-band, .contact-band { width: 100%; }
+}

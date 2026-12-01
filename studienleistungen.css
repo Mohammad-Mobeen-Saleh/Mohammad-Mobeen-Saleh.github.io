@@ -437,3 +437,8 @@
 @media (max-width: 780px) {
     .results-hero, .semester-section { width: min(1180px, calc(100% - 32px)); }
 }
+
+@media (max-width: 780px) {
+    .result-grade.result-status { font-size: .875rem; line-height: 1.3; padding-inline: .25rem; }
+    .result-module { min-width: 0; }
+}
