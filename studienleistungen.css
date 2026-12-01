@@ -439,6 +439,15 @@
 }
 
 @media (max-width: 780px) {
-    .result-grade.result-status { font-size: .875rem; line-height: 1.3; padding-inline: .25rem; }
+    .result-row { border-bottom: .5px solid #d5d5d2; }
+    .result-grade { border-left: .5px solid #d5d5d2; }
+    .results-list { border-top-width: .5px; }
+    .result-grade.result-status {
+        font: 400 .8125rem/1.3 Arial, sans-serif;
+        color: #555;
+        white-space: nowrap;
+        letter-spacing: normal;
+        padding-inline: .25rem;
+    }
     .result-module { min-width: 0; }
 }
